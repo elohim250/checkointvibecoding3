@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carte de Prix Réparable</title>
+    <style>
+        /* Styles corrigés et améliorés */
+        .pricing {
+            width: 300px;
+            margin: 50px auto;
+            background-color: #fff;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            padding: 25px;
+            border-radius: 10px;
+            text-align: center;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            transition: transform 0.3s ease;
+        }
+
+        .pricing:hover {
+            transform: translateY(-5px);
+        }
+
+        .title {
+            font-size: 24px;
+            font-weight: bold;
+            color: #333;
+            margin-bottom: 15px;
+        }
+
+        .price {
+            font-size: 32px;
+            color: #2ecc71;
+            font-weight: bold;
+            margin: 15px 0;
+        }
+
+        .price span {
+            font-size: 16px;
+            color: #666;
+            font-weight: normal;
+        }
+
+        .features {
+            list-style: none;
+            padding: 0;
+            margin: 25px 0;
+        }
+
+        .features li {
+            padding: 10px 5px;
+            border-bottom: 1px solid #f0f0f0;
+            color: #555;
+            font-size: 14px;
+        }
+
+        .features li:last-child {
+            border-bottom: none;
+        }
+
+        .btn {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 12px 30px;
+            border: none;
+            border-radius: 25px;
+            margin-top: 20px;
+            cursor: pointer;
+            font-size: 16px;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            width: 100%;
+        }
+
+        .btn:hover {
+            background: linear-gradient(135deg, #764ba2 0%, #667eea 100%);
+            transform: scale(1.05);
+            box-shadow: 0 5px 15px rgba(102, 126, 234, 0.4);
+        }
+
+        .btn:active {
+            transform: scale(0.98);
+        }
+
+        /* Version entreprise */
+        .enterprise {
+            border: 2px solid #667eea;
+            position: relative;
+        }
+
+        .badge {
+            position: absolute;
+            top: -12px;
+            right: 20px;
+            background: #667eea;
+            color: white;
+            padding: 5px 15px;
+            border-radius: 20px;
+            font-size: 12px;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="pricing">
+        <!-- BUG CORRIGÉ : balise h2 mal fermée -->
+        <h2 class="title">Forfait de base</h2>
+        <p class="price">9,99 $<span>/mois</span></p>
+
+        <ul class="features">
+            <li>✅ 1 Go de stockage</li>
+            <li>✅ Assistance de base</li>
+            <li>✅ Toutes les fonctionnalités principales</li>
+        </ul>
+
+        <!-- BUG CORRIGÉ : ajout d'un vrai comportement au bouton -->
+        <button class="btn" onclick="handleTrial('basic')">Démarrer l'essai</button>
+    </div>
+
+    <script>
+        function handleTrial(plan) {
+            alert(`Démarrage de l'essai pour le plan ${plan} !`);
+            // Logique réelle ici (API call, etc.)
+        }
+    </script>
+</body>
+</html>
